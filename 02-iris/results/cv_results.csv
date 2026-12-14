@@ -1,0 +1,4 @@
+model,cv_mean_accuracy,cv_std_accuracy
+logistic_regression,0.96,0.0133
+knn_k5,0.9533,0.034
+decision_tree,0.9267,0.0389
