@@ -13,5 +13,6 @@ copied from elsewhere.
 | # | Project | Folder | Post |
 |---|---------|--------|------|
 | 1 | EDA Portfolio | [`01-eda-portfolio`](01-eda-portfolio) | [nicolasduque.com/blog/eda-portfolio](https://nicolasduque.com/blog/eda-portfolio) |
+| 2 | Iris Dataset | [`02-iris`](02-iris) | [nicolasduque.com/blog/iris-dataset](https://nicolasduque.com/blog/iris-dataset) |
 
 _(The table fills in as projects land.)_
