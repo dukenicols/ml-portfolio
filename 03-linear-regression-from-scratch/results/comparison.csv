@@ -1,0 +1,4 @@
+model,fit_seconds,train_mse,test_mse,train_r2,test_r2
+scratch (normal equation),0.000278,2734.7509,3424.2593,0.553925,0.332233
+scratch (gradient descent),0.054483,2734.7509,3424.2623,0.553925,0.332233
+sklearn LinearRegression,0.001207,2734.7509,3424.2593,0.553925,0.332233
