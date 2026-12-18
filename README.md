@@ -13,5 +13,6 @@ copied from elsewhere.
 | # | Project | Folder | Post |
 |---|---------|--------|------|
 | 1 | EDA Portfolio | [`01-eda-portfolio`](01-eda-portfolio) | [nicolasduque.com/blog/eda-portfolio](https://nicolasduque.com/blog/eda-portfolio) |
+| 4 | Titanic Survival Prediction | [`04-titanic-survival`](04-titanic-survival) | PR open, not merged yet |
 
 _(The table fills in as projects land.)_
