@@ -1,0 +1,5 @@
+model,cv_mean_accuracy,cv_std_accuracy
+random_forest,0.8282,0.0324
+logistic_regression,0.8271,0.0282
+decision_tree,0.8249,0.033
+baseline_most_frequent,0.6162,0.0023
