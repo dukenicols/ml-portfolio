@@ -13,5 +13,6 @@ copied from elsewhere.
 | # | Project | Folder | Post |
 |---|---------|--------|------|
 | 1 | EDA Portfolio | [`01-eda-portfolio`](01-eda-portfolio) | [nicolasduque.com/blog/eda-portfolio](https://nicolasduque.com/blog/eda-portfolio) |
+| 6 | Image Classification System | [`06-image-classification`](06-image-classification) | [nicolasduque.com/blog/image-classification-system](https://nicolasduque.com/blog/image-classification-system) |
 
 _(The table fills in as projects land.)_
