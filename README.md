@@ -13,5 +13,6 @@ copied from elsewhere.
 | # | Project | Folder | Post |
 |---|---------|--------|------|
 | 1 | EDA Portfolio | [`01-eda-portfolio`](01-eda-portfolio) | [nicolasduque.com/blog/eda-portfolio](https://nicolasduque.com/blog/eda-portfolio) |
+| 7 | Sentiment Analysis System | [`07-sentiment-analysis`](07-sentiment-analysis) | PR open, not merged yet |
 
 _(The table fills in as projects land.)_
