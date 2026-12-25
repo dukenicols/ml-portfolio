@@ -1,0 +1,4 @@
+model,cv_mean_accuracy,cv_std_accuracy,cv_mean_churn_recall
+logistic_regression,0.747,0.009,0.802
+random_forest,0.7565,0.0136,0.7935
+baseline_most_frequent,0.7342,0.0003,0.0
