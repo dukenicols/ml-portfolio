@@ -13,5 +13,6 @@ copied from elsewhere.
 | # | Project | Folder | Post |
 |---|---------|--------|------|
 | 1 | EDA Portfolio | [`01-eda-portfolio`](01-eda-portfolio) | [nicolasduque.com/blog/eda-portfolio](https://nicolasduque.com/blog/eda-portfolio) |
+| 9 | Stock Price Predictor | [`09-stock-price-predictor`](09-stock-price-predictor) | [nicolasduque.com/blog/stock-price-predictor](https://nicolasduque.com/blog/stock-price-predictor) |
 
 _(The table fills in as projects land.)_
