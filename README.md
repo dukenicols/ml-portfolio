@@ -13,5 +13,6 @@ copied from elsewhere.
 | # | Project | Folder | Post |
 |---|---------|--------|------|
 | 1 | EDA Portfolio | [`01-eda-portfolio`](01-eda-portfolio) | [nicolasduque.com/blog/eda-portfolio](https://nicolasduque.com/blog/eda-portfolio) |
+| 10 | Build your own Neural Network | [`10-neural-network-from-scratch`](10-neural-network-from-scratch) | [nicolasduque.com/blog/neural-network-from-scratch](https://nicolasduque.com/blog/neural-network-from-scratch) |
 
 _(The table fills in as projects land.)_
