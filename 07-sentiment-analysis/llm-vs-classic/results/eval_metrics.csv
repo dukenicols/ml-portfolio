@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1,cohens_kappa_vs_naive_bayes,percent_agreement_vs_naive_bayes,brier_score,expected_calibration_error
+0.83,0.8142857142857143,0.855,0.8341463414634146,0.855108668498626,0.9275,0.1720275805271092,0.2076869369214865
